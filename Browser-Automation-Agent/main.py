@@ -8,9 +8,9 @@ async def main():
     await start_browser()
 
     await login(
-        url="https://api.imis.com.pk:9001",
-        username="admin_imis@yopmail.com",
-        password="Intra$12345"
+        url="http://localhost:8080",
+        username="admin@example.com",
+        password="PASSWORD"
     )
 
     await asyncio.sleep(5)
